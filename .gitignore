@@ -70,3 +70,9 @@ tracking/evaluation_results/overlays/
 graphify-out/
 *.mp4
 *.avi
+
+runs/
+data/
+mlruns/
+.pytest_cache/
+.ruff_cache/

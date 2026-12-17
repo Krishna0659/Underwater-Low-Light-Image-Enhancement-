@@ -1,0 +1,60 @@
+{
+  "sha256": {
+    "checkpoints/training_history.json": "5c5e53581b316e0fd0ca629d5a04d2efdecc8d9c46c63575ca6c98690156f3da",
+    "tracking/ostrack_training_history.json": "e0ca73cb33002c6f7111cadcde7d0c45b88d72e981b80cf1a38c486f5ad56f38",
+    "tracking/configs/dataset_split.json": "494a02875b69a71b52c85188b9885ba55273b51b0a2aab759373c45817c5fd31",
+    "tracking/evaluation_results/ostrack_eval_metrics.json": "2a862d3a8d33e57ccbf52a46e0f4e61206f488633701d52c9c2fa5ce4867bd45",
+    "evaluation_results.json": "a7ae17f2986e822062b3a95080786a66a5c479844b7e15ef9e970841d6b95f26"
+  },
+  "unique_train": 102,
+  "unique_val": 18,
+  "overlap": [],
+  "unmatched": [],
+  "listed_val_frames": 6388,
+  "scored_frames": 6362,
+  "reported_frames": 6362,
+  "macro_auc": 0.5796231492776367,
+  "worst": [
+    {
+      "video": "Part1_7/Video_0045",
+      "frames": 350,
+      "success_auc": 0.19714285714285715,
+      "precision_20px": 0.04857142857142857,
+      "norm_precision_auc": 0.12588235294117647,
+      "failures": 1
+    },
+    {
+      "video": "Part3_7/Video_0139",
+      "frames": 386,
+      "success_auc": 0.32500253987605404,
+      "precision_20px": 0.3601036269430052,
+      "norm_precision_auc": 0.3157573910393172,
+      "failures": 1
+    },
+    {
+      "video": "Part1_7/Video_0059",
+      "frames": 354,
+      "success_auc": 0.3336656696576936,
+      "precision_20px": 0.3022598870056497,
+      "norm_precision_auc": 0.34817768915475794,
+      "failures": 4
+    }
+  ],
+  "threshold_misses": [
+    "LPIPS"
+  ],
+  "enhancement": {
+    "segments": 3,
+    "rows": 40,
+    "first": 1,
+    "last": 10,
+    "run": "d48b50eb97e145068ac1d050a9e28c65"
+  },
+  "tracking": {
+    "segments": 1,
+    "rows": 10,
+    "first": 2,
+    "last": 20,
+    "run": "c1f5cd2683c64686acd704972746c7c2"
+  }
+}

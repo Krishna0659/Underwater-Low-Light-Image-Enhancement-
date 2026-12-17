@@ -1,0 +1,14 @@
+**
+!requirements-eval.txt
+!research/
+!research/*.py
+!src/
+!src/*.py
+!tracking/
+!tracking/src/
+!tracking/src/*.py
+**/__pycache__/
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.onnx

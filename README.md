@@ -1,5 +1,27 @@
 # Unified Underwater Video Processing Pipeline
 
+## Reproducible evaluation and deployment
+
+Does enhancement improve single-object tracking under poor visibility? The [research guide](RESEARCH.md) covers the architecture, dataset audit, historical benchmarks, failure cases, MLflow, CPU and GPU profiling, Docker, FastAPI and the Streamlit dashboard.
+
+**Current evidence.** The archive reports 26.67 dB PSNR and 0.9134 SSIM on 560 samples. LPIPS missed its target. A new [metadata audit](evidence/sequence_audit.csv) reconciles all 6,362 scored validation frames and recovers the archived 0.57224 tracking success AUC from per-video scores. Original data and checkpoints are absent. The effect of enhancement on tracking remains unmeasured. Retraining and architectural ablations are deferred.
+
+![Historical evaluation](evidence/historical.png)
+
+With Python 3.12 in an isolated environment, these commands work without task checkpoints.
+
+```sh
+python -m pip install -r requirements-eval.txt
+python -m pytest tests -q -rs
+python -m research.history
+python -m research.report
+python -m streamlit run dashboard.py
+```
+
+Run `python -m uvicorn research.api:app --workers 1` for local image, batch and asynchronous video processing. Check `/ready` for loaded capabilities. The original hackathon workflow below requires external assets.
+
+## Original hackathon workflow
+
 This repository provides an end-to-end unified underwater computer vision pipeline integrating **Task 1: Underwater Video Enhancement** with **Task 2: Track A (Single-Object Visual Tracking)** and/or **Track B (Instance & Connected-Component Segmentation)**.
 
 ---
